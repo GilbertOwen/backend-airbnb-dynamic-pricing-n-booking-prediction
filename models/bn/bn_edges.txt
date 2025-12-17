@@ -1,0 +1,10 @@
+room_type->PriceBucket_static
+property_type->PriceBucket_static
+accommodates_bin->PriceBucket_static
+amenity_bin->PriceBucket_static
+bathrooms_bin->PriceBucket_static
+minnights_bin->PriceBucket_static
+instant_bookable->PriceBucket_static
+rating_bin->PriceBucket_static
+reviews_bin->PriceBucket_static
+host_is_superhost->PriceBucket_static

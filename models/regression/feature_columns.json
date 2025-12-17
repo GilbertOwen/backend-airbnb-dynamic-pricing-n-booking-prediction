@@ -1,0 +1,34 @@
+{
+  "numeric": [
+    "amenity_score",
+    "bathrooms_float",
+    "minimum_nights",
+    "number_of_reviews",
+    "peer_median_price",
+    "latitude",
+    "longitude",
+    "accommodates"
+  ],
+  "categorical": [
+    "room_type",
+    "property_type",
+    "accommodates_bin",
+    "instant_bookable",
+    "host_is_superhost"
+  ],
+  "all": [
+    "amenity_score",
+    "bathrooms_float",
+    "minimum_nights",
+    "number_of_reviews",
+    "peer_median_price",
+    "latitude",
+    "longitude",
+    "accommodates",
+    "room_type",
+    "property_type",
+    "accommodates_bin",
+    "instant_bookable",
+    "host_is_superhost"
+  ]
+}

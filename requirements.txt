@@ -1,0 +1,6 @@
+pandas
+numpy
+pgmpy
+networkx
+scikit-learn
+pyarrow
